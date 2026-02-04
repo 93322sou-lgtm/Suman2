@@ -1,0 +1,114 @@
+body {
+    background: #020617;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Responsive Grid Layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+/* Card Design */
+.card {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(255,215,0,0.2);
+
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover Animation */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255,215,0,0.5);
+}
+
+/* LARGE PRICE */
+.price {
+    font-size: 2.4em;       /* MAIN CHANGE */
+    font-weight: bold;
+    color: #ffd700;
+    word-wrap: break-word;
+    transition: color 0.3s ease;
+}
+
+/* Volume Text */
+.volume {
+    color: #94a3b8;
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+/* Hover color effect */
+.card:hover .price {
+    color: #ffea70;
+}
+
+/* -------- MOBILE OPTIMIZATION -------- */
+@media (max-width: 768px) {
+
+    .grid {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .card {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .price {
+        font-size: 2em;
+    }
+
+    .volume {
+        font-size: 0.85em;
+    }
+
+    .card:hover {
+        transform: none;
+        box-shadow: 0 0 10px rgba(255,215,0,0.2);
+    }
+}
+
+/* Extra Small Screens */
+@media (max-width: 480px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price {
+        font-size: 1.8em;
+    }
+}
+.menu {
+    display: none;
+    background: #0b1221;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+.menu div {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #222;
+}
+
+.menu div:hover {
+    background: #111a33;
+}
+
+.price {
+    cursor: pointer;
+}

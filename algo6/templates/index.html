@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soujas_algo</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center">Soujas_algo</h1>
+
+<div class="grid">
+
+    <div class="card" id="BTCUSD">
+        <h2>BTCUSD</h2>
+        <div class="price" onclick="toggleMenu('BTCUSD')">--</div>
+
+        <div class="menu" id="menu-BTCUSD">
+            <div onclick="openPage('chart','BTCUSD')">Chart</div>
+            <div onclick="openPage('analysis','BTCUSD')">Analysis</div>
+            <div onclick="openPage('positions','BTCUSD')">Positions</div>
+            <div onclick="openPage('controls','BTCUSD')">Controls</div>
+        </div>
+    </div>
+
+    <div class="card" id="ETHUSD">
+        <h2>ETHUSD</h2>
+        <div class="price" onclick="toggleMenu('ETHUSD')">--</div>
+
+        <div class="menu" id="menu-ETHUSD">
+            <div onclick="openPage('chart','ETHUSD')">Chart</div>
+            <div onclick="openPage('analysis','ETHUSD')">Analysis</div>
+            <div onclick="openPage('positions','ETHUSD')">Positions</div>
+            <div onclick="openPage('controls','ETHUSD')">Controls</div>
+        </div>
+    </div>
+
+    <div class="card" id="SOLUSD">
+        <h2>SOLUSD</h2>
+        <div class="price" onclick="toggleMenu('SOLUSD')">--</div>
+
+        <div class="menu" id="menu-SOLUSD">
+            <div onclick="openPage('chart','SOLUSD')">Chart</div>
+            <div onclick="openPage('analysis','SOLUSD')">Analysis</div>
+            <div onclick="openPage('positions','SOLUSD')">Positions</div>
+            <div onclick="openPage('controls','SOLUSD')">Controls</div>
+        </div>
+    </div>
+
+    <div class="card" id="XRPUSD">
+        <h2>XRPUSD</h2>
+        <div class="price" onclick="toggleMenu('XRPUSD')">--</div>
+
+        <div class="menu" id="menu-XRPUSD">
+            <div onclick="openPage('chart','XRPUSD')">Chart</div>
+            <div onclick="openPage('analysis','XRPUSD')">Analysis</div>
+            <div onclick="openPage('positions','XRPUSD')">Positions</div>
+            <div onclick="openPage('controls','XRPUSD')">Controls</div>
+        </div>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
